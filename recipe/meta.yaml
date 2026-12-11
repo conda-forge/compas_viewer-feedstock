@@ -1,13 +1,13 @@
 {% set name = "compas_viewer" %}
-{% set version = "2.0.1" %}
+{% set version = "3.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: dc31437d724478ea145854b0ebf8d4b3d6c00e245194aa32ac1ef6be3b71220e
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 85de4b0a473ac39d0733c6ce128843807d45b054a76df4ef05ec80e902cf9fdc
 
 build:
   noarch: python
